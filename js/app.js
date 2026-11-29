@@ -1746,7 +1746,7 @@ function openProjectMenu(p,anchor){
     }
     else if(a==='del') deleteProject(p);
   }));
-  openPopEl('menu',el,anchor,'right');
+  openPopEl('menu',el,anchor,'left');
 }
 function openProjects(){
   if(popKind==='proj'){ closePop(); return; }
@@ -1767,7 +1767,7 @@ function openProjects(){
     const row=e.target.closest('.proj-item'); if(!row) return;
     const p=S.projects.find(x=>x.id===row.dataset.id); if(!p) return;
     const more=e.target.closest('.pi-more');
-    if(more){ openProjectMenu(p,more); return; }
+    if(more){ openProjectMenu(p,$('#projBtn')); return; }
     closePop(); switchProject(p.id);
   });
   el.querySelector('[data-p="new"]').addEventListener('click',()=>{ closePop(); openProjectModal('new'); });
