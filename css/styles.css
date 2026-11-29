@@ -386,6 +386,7 @@ button.st-item:hover{background:var(--hover); color:var(--fg)}
 .proj-item .pi-sub{font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .proj-item .pi-more{opacity:0;width:24px;height:24px}
 .proj-item:hover .pi-more,.proj-item.active .pi-more{opacity:1}
+@media (hover:none){.proj-item .pi-more{opacity:1;width:28px;height:28px}}
 .proj-foot{display:flex;gap:6px;padding:8px 6px 4px;margin-top:6px;border-top:1px solid var(--border-muted)}
 .proj-foot .btn{flex:1;justify-content:center}
 .pop-prob{width:380px; max-width:calc(100vw - 20px)}
